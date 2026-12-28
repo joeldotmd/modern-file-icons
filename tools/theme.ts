@@ -251,6 +251,9 @@ function pixels(svg: string, size: number): Buffer {
 }
 
 const bleedStep = 4 / 24;
+// Hosts use the bleed documented in the README to size every icon. Keep that minimum even when the
+// artwork needs less, and allow more for artwork that extends farther.
+const minimumBleed = 8 / 24;
 
 /** Image size and offset that make a framed icon cover exactly `size` pixels of layout. */
 export function bleedBox(size: number, bleed: number): { image: number; offset: number } {
@@ -349,7 +352,8 @@ export async function buildProfile(
   if (measured >= 0.5) throw new Error("artwork overflows its frame by half its size or more");
   // Bleed comes in steps of 4 of the 24 icon units, so its margin is a whole number of pixels
   // at 18 px and 24 px and the image is never resampled off the pixel grid.
-  const bleed = givenBleed ?? Math.ceil(measured / bleedStep - 1e-9) * bleedStep;
+  const bleed =
+    givenBleed ?? Math.max(minimumBleed, Math.ceil(measured / bleedStep - 1e-9) * bleedStep);
   if (measured > bleed) throw new Error("profile overflow exceeds the shared bleed");
   for (const [name, size] of Object.entries(fixedSizes)) {
     if (!Number.isInteger(bleedBox(size, bleed).offset))

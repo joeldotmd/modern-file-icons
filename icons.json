@@ -13055,6 +13055,50 @@
       "svg": "icons/folders/folder-phosphor-video-open.svg"
     },
     {
+      "id": "folder-soft",
+      "name": "Closed Folder with Soft Fill",
+      "category": "folder",
+      "style": "mixed",
+      "sources": [
+        {
+          "library": "lucide-react",
+          "icon": "Folder",
+          "version": "1.53.0",
+          "license": "licenses/lucide-isc.md"
+        }
+      ],
+      "customization": { "color": true, "strokeWidth": true },
+      "modifications": "Filled the folder with the outline color at 40% opacity.",
+      "release": {
+        "status": "eligible",
+        "basis": "GENERIC SOURCE-PACK ICON; USE WITH NOTICES; GENERIC LICENSED MOTIF"
+      },
+      "variantGroup": "folder-soft",
+      "svg": "icons/folders/folder-soft.svg"
+    },
+    {
+      "id": "folder-soft-open",
+      "name": "Open Folder with Soft Fill",
+      "category": "folder",
+      "style": "mixed",
+      "sources": [
+        {
+          "library": "lucide-react",
+          "icon": "FolderOpen",
+          "version": "1.53.0",
+          "license": "licenses/lucide-isc.md"
+        }
+      ],
+      "customization": { "color": true, "strokeWidth": true },
+      "modifications": "Filled only the front flap with the outline color at 40% opacity.",
+      "release": {
+        "status": "eligible",
+        "basis": "GENERIC SOURCE-PACK ICON; USE WITH NOTICES; GENERIC LICENSED MOTIF"
+      },
+      "variantGroup": "folder-soft",
+      "svg": "icons/folders/folder-soft-open.svg"
+    },
+    {
       "id": "folder-solar-add-square",
       "name": "Lucide closed folder + Solar · AddSquare",
       "category": "folder",

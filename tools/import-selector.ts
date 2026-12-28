@@ -484,11 +484,12 @@ function assertSourcesAgree(records: ReviewRecords, source: SelectorSource): voi
   }
 }
 
+export async function formatJson(path: string, value: unknown): Promise<string> {
+  return format(JSON.stringify(value), { ...(await resolveConfig(path)), parser: "json" });
+}
+
 async function writeJson(path: string, value: unknown): Promise<void> {
-  const formatted = await format(JSON.stringify(value), {
-    ...(await resolveConfig(path)),
-    parser: "json",
-  });
+  const formatted = await formatJson(path, value);
   await mkdir(dirname(path), { recursive: true });
   await writeFile(path, formatted);
 }
@@ -727,7 +728,15 @@ export async function importSelector(
     }
   }
 
-  await writeArtworks(root, artworks, only === null);
+  // Keep both folder states and other approved alternatives when pruning unused imports.
+  const alternatives = new Set(
+    Object.values(records.decisions)
+      .flatMap((record) => record.alternatives.filter((pick) => pick.visualApproved))
+      .flatMap((pick) => [pick.icon, pick.expandedIcon])
+      .filter((ref) => ref !== null)
+      .map(canonicalArtworkId),
+  );
+  await writeArtworks(root, artworks, only === null, alternatives);
   await writeFile(join(root, ownerNoticePath), ownerNotice(rights.register));
 
   const associations: ThemeAssociations = {
@@ -791,6 +800,7 @@ async function writeArtworks(
   root: string,
   artworks: Map<string, Artwork>,
   pruneStale: boolean,
+  alternatives: Set<string>,
 ): Promise<void> {
   const existing = new Map<string, { path: string; imported: boolean }>();
   const paths = [
@@ -821,7 +831,7 @@ async function writeArtworks(
   }
   if (!pruneStale) return;
   for (const [id, current] of existing) {
-    if (current.imported && !artworks.has(id)) {
+    if (current.imported && !artworks.has(id) && !alternatives.has(id)) {
       await rm(join(root, current.path));
       await rm(join(root, current.path.replace(/\.json$/, ".svg")), { force: true });
     }
