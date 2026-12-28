@@ -4,8 +4,9 @@ A curated file and folder icon theme for editors and developer tools. It combine
 
 ## What it includes
 
-- **838 canonical SVGs**: 428 folders, 387 symbols and 23 files, each with sibling JSON metadata for provenance, licensing and changes.
+- **839 canonical SVGs**: 430 folders, 386 symbols and 23 files, each with sibling JSON metadata for provenance, licensing and changes.
 - **867 theme decisions**: 595 file types and 272 folder names, with reviewed colors, strokes and folder states.
+- All 272 folder kinds share the same open and closed shapes. Each uses its outline color for a translucent fill.
 - A VS Code-compatible icon theme manifest, plus rendering details for bleed and fixed-size artwork.
 - Light/dark variants, rights-aware release builds and per-file licence notices.
 
@@ -55,6 +56,17 @@ The release SVGs already carry their resolved colors. Hosts load them as images 
 | `THIRD-PARTY-NOTICES.md`    | Licence exceptions and required credits                                         |
 
 `dist/` is generated. Maintainers import and visually check the theme against a private review selector, which is not part of this repository. Building, packaging and the rights checks need only the files here.
+
+## Change the color of a folder icon
+
+In `themes/modern-file-icons/selections.json`, set the folder’s `primary.hex` to a six-digit color such as `#546e7a`. Run these commands to update the theme and rebuild the icons.
+
+```sh
+bun run folders:generate
+bun run theme:build
+```
+
+`bun run folders:generate` also builds the open and closed SVGs from the plain folder outlines. To adjust the fill opacity for all folders, change `fillOpacity` in `tools/soft-folders.ts` and repeat both commands. If you edit artwork metadata, also run `bun run icons:generate`.
 
 ## Checks and verification
 

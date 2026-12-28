@@ -9,7 +9,7 @@
     },
     "selections": {
       "path": "themes/modern-file-icons/selections.json",
-      "sha256": "58467ba4d8d054cdce7c74baccfed179893d8959c8ee919399b5bc047c623558"
+      "sha256": "befaae5de00f2ba88006b9d599b474fa1eefe4c9d23178e59d9e0d749b1ec646"
     },
     "calibration": {
       "path": "themes/modern-file-icons/folder-calibration.json",
@@ -4195,2999 +4195,2179 @@
     },
     "folder:folder": {
       "kind": "folder",
-      "selection": { "icon": "lucide:Folder", "expandedIcon": "lucide:FolderOpen" },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#8491A5", "dark": "#8491A5" },
       "visualApproved": true,
-      "artwork": "lucide-folder",
-      "expandedArtwork": "lucide-folder-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-admin": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:lucide_ShieldUser:closed",
-        "expandedIcon": "matched-folder:lucide_ShieldUser:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#546e7a", "dark": "#546e7a" },
       "visualApproved": true,
-      "artwork": "folder-lucide-shield-user",
-      "expandedArtwork": "folder-lucide-shield-user-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-android": {
       "kind": "folder",
-      "selection": {
-        "icon": "proposal:folder-androidlogo-phosphor-fill-closed",
-        "expandedIcon": "proposal:folder-androidlogo-phosphor-fill-open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#8bc34a", "dark": "#8bc34a" },
       "visualApproved": true,
-      "artwork": "folder-androidlogo-phosphor-fill",
-      "expandedArtwork": "folder-androidlogo-phosphor-fill-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-angular": {
       "kind": "folder",
-      "selection": {
-        "icon": "owner-pending:angular:folder:closed",
-        "expandedIcon": "owner-pending:angular:folder:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#E40035", "dark": "#E40035" },
       "visualApproved": true,
-      "artwork": "folder-owner-angular",
-      "expandedArtwork": "folder-owner-angular-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-animation": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:lucide_Film:closed",
-        "expandedIcon": "matched-folder:lucide_Film:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#ec407a", "dark": "#ec407a" },
       "visualApproved": true,
-      "artwork": "folder-lucide-film",
-      "expandedArtwork": "folder-lucide-film-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-ansible": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:lucide_Workflow:closed",
-        "expandedIcon": "matched-folder:lucide_Workflow:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#616161", "dark": "#616161" },
       "visualApproved": true,
-      "artwork": "folder-lucide-workflow",
-      "expandedArtwork": "folder-lucide-workflow-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-api": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:huge_ApiIcon:closed",
-        "expandedIcon": "matched-folder:huge_ApiIcon:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#fbc02d", "dark": "#fbc02d" },
       "visualApproved": true,
-      "artwork": "folder-huge-api",
-      "expandedArtwork": "folder-huge-api-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-apollo": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:phosphor-semantic_Graph_regular:closed",
-        "expandedIcon": "matched-folder:phosphor-semantic_Graph_regular:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#7e57c2", "dark": "#7e57c2" },
       "visualApproved": true,
-      "artwork": "folder-phosphor-graph",
-      "expandedArtwork": "folder-phosphor-graph-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-app": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:lucide_LayoutGrid:closed",
-        "expandedIcon": "matched-folder:lucide_LayoutGrid:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#ef5350", "dark": "#ef5350" },
       "visualApproved": true,
-      "artwork": "folder-lucide-layout-grid",
-      "expandedArtwork": "folder-lucide-layout-grid-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-appwrite": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:lucide_CloudCog:closed",
-        "expandedIcon": "matched-folder:lucide_CloudCog:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#ff4081", "dark": "#ff4081" },
       "visualApproved": true,
-      "artwork": "folder-lucide-cloud-cog",
-      "expandedArtwork": "folder-lucide-cloud-cog-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-archive": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:lucide_Archive:closed",
-        "expandedIcon": "matched-folder:lucide_Archive:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#ffa726", "dark": "#ffa726" },
       "visualApproved": true,
-      "artwork": "folder-lucide-archive",
-      "expandedArtwork": "folder-lucide-archive-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-assembly": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:lucide_Binary:closed",
-        "expandedIcon": "matched-folder:lucide_Binary:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#ff6e40", "dark": "#ff6e40" },
       "visualApproved": true,
-      "artwork": "folder-lucide-binary",
-      "expandedArtwork": "folder-lucide-binary-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-astro": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:lucide_Orbit:closed",
-        "expandedIcon": "matched-folder:lucide_Orbit:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#7c4dff", "dark": "#7c4dff" },
       "visualApproved": true,
-      "artwork": "folder-lucide-orbit",
-      "expandedArtwork": "folder-lucide-orbit-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-atom": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:huge_Atom01Icon:closed",
-        "expandedIcon": "matched-folder:huge_Atom01Icon:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#1e88e5", "dark": "#1e88e5" },
       "visualApproved": true,
-      "artwork": "folder-huge-atom-01",
-      "expandedArtwork": "folder-huge-atom-01-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-attachment": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:lucide_Paperclip:closed",
-        "expandedIcon": "matched-folder:lucide_Paperclip:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#9c27b0", "dark": "#9c27b0" },
       "visualApproved": true,
-      "artwork": "folder-lucide-paperclip",
-      "expandedArtwork": "folder-lucide-paperclip-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-audio": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:lucide_Music:closed",
-        "expandedIcon": "matched-folder:lucide_Music:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#ef5350", "dark": "#ef5350" },
       "visualApproved": true,
-      "artwork": "folder-lucide-music",
-      "expandedArtwork": "folder-lucide-music-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-aurelia": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:huge_Settings02Icon:closed",
-        "expandedIcon": "matched-folder:huge_Settings02Icon:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#f06292", "dark": "#f06292" },
       "visualApproved": true,
-      "artwork": "folder-huge-settings-02",
-      "expandedArtwork": "folder-huge-settings-02-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-aws": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:huge_CloudIcon:closed",
-        "expandedIcon": "matched-folder:huge_CloudIcon:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#FF9900", "dark": "#FF9900" },
       "visualApproved": true,
-      "artwork": "folder-huge-cloud",
-      "expandedArtwork": "folder-huge-cloud-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-azure-pipelines": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:huge_CloudIcon:closed",
-        "expandedIcon": "matched-folder:huge_CloudIcon:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#1e88e5", "dark": "#1e88e5" },
       "visualApproved": true,
-      "artwork": "folder-huge-cloud",
-      "expandedArtwork": "folder-huge-cloud-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-backup": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:lucide_RotateCcwClock:closed",
-        "expandedIcon": "matched-folder:lucide_RotateCcwClock:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#8d6e63", "dark": "#8d6e63" },
       "visualApproved": true,
-      "artwork": "folder-lucide-rotate-ccw-clock",
-      "expandedArtwork": "folder-lucide-rotate-ccw-clock-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-base": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:lucide_BrickWall:closed",
-        "expandedIcon": "matched-folder:lucide_BrickWall:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#8d6e63", "dark": "#8d6e63" },
       "visualApproved": true,
-      "artwork": "folder-lucide-brick-wall",
-      "expandedArtwork": "folder-lucide-brick-wall-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-batch": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:huge_ListVideoIcon:closed",
-        "expandedIcon": "matched-folder:huge_ListVideoIcon:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#616161", "dark": "#616161" },
       "visualApproved": true,
-      "artwork": "folder-huge-list-video",
-      "expandedArtwork": "folder-huge-list-video-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-benchmark": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:phosphor-semantic_Speedometer_regular:closed",
-        "expandedIcon": "matched-folder:phosphor-semantic_Speedometer_regular:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#1e88e5", "dark": "#1e88e5" },
       "visualApproved": true,
-      "artwork": "folder-phosphor-speedometer",
-      "expandedArtwork": "folder-phosphor-speedometer-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-bibliography": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:phosphor-semantic_Books_regular:closed",
-        "expandedIcon": "matched-folder:phosphor-semantic_Books_regular:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#a1887f", "dark": "#a1887f" },
       "visualApproved": true,
-      "artwork": "folder-phosphor-books",
-      "expandedArtwork": "folder-phosphor-books-open",
-      "stroke": { "scope": "motif", "scale": 0.6666666666666666, "motifWidth": 1.333 }
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-bicep": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:lucide_BicepsFlexed:closed",
-        "expandedIcon": "matched-folder:lucide_BicepsFlexed:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#fbc02d", "dark": "#fbc02d" },
       "visualApproved": true,
-      "artwork": "folder-lucide-biceps-flexed",
-      "expandedArtwork": "folder-lucide-biceps-flexed-open",
-      "stroke": { "scope": "motif", "scale": 0.8333333333333334 }
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-blender": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:huge_BlenderIcon:closed",
-        "expandedIcon": "matched-folder:huge_BlenderIcon:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#ff9800", "dark": "#ff9800" },
       "visualApproved": true,
-      "artwork": "folder-huge-blender",
-      "expandedArtwork": "folder-huge-blender-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-bloc": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:lucide_Hexagon:closed",
-        "expandedIcon": "matched-folder:lucide_Hexagon:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#26a69a", "dark": "#26a69a" },
       "visualApproved": true,
-      "artwork": "folder-lucide-hexagon",
-      "expandedArtwork": "folder-lucide-hexagon-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-bower": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:lucide_Bird:closed",
-        "expandedIcon": "matched-folder:lucide_Bird:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#8d6e63", "dark": "#8d6e63" },
       "visualApproved": true,
-      "artwork": "folder-lucide-bird",
-      "expandedArtwork": "folder-lucide-bird-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-buildkite": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:huge_KiteIcon:closed",
-        "expandedIcon": "matched-folder:huge_KiteIcon:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#4caf50", "dark": "#4caf50" },
       "visualApproved": true,
-      "artwork": "folder-huge-kite",
-      "expandedArtwork": "folder-huge-kite-open",
-      "stroke": { "scope": "motif", "scale": 0.6666666666666666 }
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-cart": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:lucide_ShoppingCart:closed",
-        "expandedIcon": "matched-folder:lucide_ShoppingCart:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#009688", "dark": "#009688" },
       "visualApproved": true,
-      "artwork": "folder-lucide-shopping-cart",
-      "expandedArtwork": "folder-lucide-shopping-cart-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-changesets": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:phosphor-semantic_Butterfly_regular:closed",
-        "expandedIcon": "matched-folder:phosphor-semantic_Butterfly_regular:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#2196f3", "dark": "#2196f3" },
       "visualApproved": true,
-      "artwork": "folder-phosphor-butterfly",
-      "expandedArtwork": "folder-phosphor-butterfly-open",
-      "stroke": { "scope": "motif", "scale": 1.3333333333333333, "motifWidth": 2.667 }
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-ci": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:lucide_RefreshCw:closed",
-        "expandedIcon": "matched-folder:lucide_RefreshCw:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#0288d1", "dark": "#0288d1" },
       "visualApproved": true,
-      "artwork": "folder-lucide-refresh-cw",
-      "expandedArtwork": "folder-lucide-refresh-cw-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-circleci": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:lucide_CircleDot:closed",
-        "expandedIcon": "matched-folder:lucide_CircleDot:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#546e7a", "dark": "#546e7a" },
       "visualApproved": true,
-      "artwork": "folder-lucide-circle-dot",
-      "expandedArtwork": "folder-lucide-circle-dot-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-class": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:phosphor-semantic_Blueprint_regular:closed",
-        "expandedIcon": "matched-folder:phosphor-semantic_Blueprint_regular:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#ef5350", "dark": "#ef5350" },
       "visualApproved": true,
-      "artwork": "folder-phosphor-blueprint",
-      "expandedArtwork": "folder-phosphor-blueprint-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-claude": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:lucide_Bot:closed",
-        "expandedIcon": "matched-folder:lucide_Bot:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#ff7043", "dark": "#ff7043" },
       "visualApproved": true,
-      "artwork": "folder-lucide-bot",
-      "expandedArtwork": "folder-lucide-bot-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-client": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:huge_MonitorSmartphoneIcon:closed",
-        "expandedIcon": "matched-folder:huge_MonitorSmartphoneIcon:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#039be5", "dark": "#039be5" },
       "visualApproved": true,
-      "artwork": "folder-huge-monitor-smartphone",
-      "expandedArtwork": "folder-huge-monitor-smartphone-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-cline": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:lucide_Bot:closed",
-        "expandedIcon": "matched-folder:lucide_Bot:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#42a5f5", "dark": "#42a5f5" },
       "visualApproved": true,
-      "artwork": "folder-lucide-bot",
-      "expandedArtwork": "folder-lucide-bot-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-cloud-functions": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:huge_CloudLightningIcon:closed",
-        "expandedIcon": "matched-folder:huge_CloudLightningIcon:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#365BD8", "dark": "#365BD8" },
       "visualApproved": true,
-      "artwork": "folder-huge-cloud-lightning",
-      "expandedArtwork": "folder-huge-cloud-lightning-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-cloudflare": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:huge_CloudIcon:closed",
-        "expandedIcon": "matched-folder:huge_CloudIcon:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#ff8a65", "dark": "#ff8a65" },
       "visualApproved": true,
-      "artwork": "folder-huge-cloud",
-      "expandedArtwork": "folder-huge-cloud-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-cluster": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:phosphor-semantic_CirclesThree_regular:closed",
-        "expandedIcon": "matched-folder:phosphor-semantic_CirclesThree_regular:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#26a69a", "dark": "#26a69a" },
       "visualApproved": true,
-      "artwork": "folder-phosphor-circles-three",
-      "expandedArtwork": "folder-phosphor-circles-three-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-cobol": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:solar_calculator-minimalistic:closed",
-        "expandedIcon": "matched-folder:solar_calculator-minimalistic:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#0288d1", "dark": "#0288d1" },
       "visualApproved": true,
-      "artwork": "folder-solar-calculator-minimalistic",
-      "expandedArtwork": "folder-solar-calculator-minimalistic-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-codex": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:lucide_Bot:closed",
-        "expandedIcon": "matched-folder:lucide_Bot:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#90a4ae", "dark": "#90a4ae" },
       "visualApproved": true,
-      "artwork": "folder-lucide-bot",
-      "expandedArtwork": "folder-lucide-bot-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-command": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:lucide_Command:closed",
-        "expandedIcon": "matched-folder:lucide_Command:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#03a9f4", "dark": "#03a9f4" },
       "visualApproved": true,
-      "artwork": "folder-lucide-command",
-      "expandedArtwork": "folder-lucide-command-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-components": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:solar_blocks:closed",
-        "expandedIcon": "matched-folder:solar_blocks:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#c0ca33", "dark": "#c0ca33" },
       "visualApproved": true,
-      "artwork": "folder-solar-blocks",
-      "expandedArtwork": "folder-solar-blocks-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-config": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:huge_Settings02Icon:closed",
-        "expandedIcon": "matched-folder:huge_Settings02Icon:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#00acc1", "dark": "#00acc1" },
       "visualApproved": true,
-      "artwork": "folder-huge-settings-02",
-      "expandedArtwork": "folder-huge-settings-02-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-connection": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:phosphor-semantic_PlugsConnected_regular:closed",
-        "expandedIcon": "matched-folder:phosphor-semantic_PlugsConnected_regular:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#00acc1", "dark": "#00acc1" },
       "visualApproved": true,
-      "artwork": "folder-phosphor-plugs-connected",
-      "expandedArtwork": "folder-phosphor-plugs-connected-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-console": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:lucide_Gamepad2:closed",
-        "expandedIcon": "matched-folder:lucide_Gamepad2:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#365BD8", "dark": "#365BD8" },
       "visualApproved": true,
-      "artwork": "folder-lucide-gamepad-2",
-      "expandedArtwork": "folder-lucide-gamepad-2-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-constant": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:lucide_Equal:closed",
-        "expandedIcon": "matched-folder:lucide_Equal:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#607d8b", "dark": "#607d8b" },
       "visualApproved": true,
-      "artwork": "folder-lucide-equal",
-      "expandedArtwork": "folder-lucide-equal-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-container": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:phosphor-semantic_ShippingContainer_regular:closed",
-        "expandedIcon": "matched-folder:phosphor-semantic_ShippingContainer_regular:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#0288d1", "dark": "#0288d1" },
       "visualApproved": true,
-      "artwork": "folder-phosphor-shipping-container",
-      "expandedArtwork": "folder-phosphor-shipping-container-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-content": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:solar_notes:closed",
-        "expandedIcon": "matched-folder:solar_notes:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#00bcd4", "dark": "#00bcd4" },
       "visualApproved": true,
-      "artwork": "folder-solar-notes",
-      "expandedArtwork": "folder-solar-notes-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-context": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:huge_GridViewIcon:closed",
-        "expandedIcon": "matched-folder:huge_GridViewIcon:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#00897b", "dark": "#00897b" },
       "visualApproved": true,
-      "artwork": "folder-huge-grid-view",
-      "expandedArtwork": "folder-huge-grid-view-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-contract": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:lucide_FileSignature:closed",
-        "expandedIcon": "matched-folder:lucide_FileSignature:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#448aff", "dark": "#448aff" },
       "visualApproved": true,
-      "artwork": "folder-lucide-file-signature",
-      "expandedArtwork": "folder-lucide-file-signature-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-controller": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:huge_Settings01Icon:closed",
-        "expandedIcon": "matched-folder:huge_Settings01Icon:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#ffc107", "dark": "#ffc107" },
       "visualApproved": true,
-      "artwork": "folder-huge-settings-01",
-      "expandedArtwork": "folder-huge-settings-01-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-core": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:phosphor-semantic_SelectionAll_regular:closed",
-        "expandedIcon": "matched-folder:phosphor-semantic_SelectionAll_regular:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#1976d2", "dark": "#1976d2" },
       "visualApproved": true,
-      "artwork": "folder-phosphor-selection-all",
-      "expandedArtwork": "folder-phosphor-selection-all-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-coverage": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:lucide_ShieldCheck:closed",
-        "expandedIcon": "matched-folder:lucide_ShieldCheck:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#26a69a", "dark": "#26a69a" },
       "visualApproved": true,
-      "artwork": "folder-lucide-shield-check",
-      "expandedArtwork": "folder-lucide-shield-check-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-css": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:lucide_Palette:closed",
-        "expandedIcon": "matched-folder:lucide_Palette:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#663399", "dark": "#663399" },
       "visualApproved": true,
-      "artwork": "folder-lucide-palette",
-      "expandedArtwork": "folder-lucide-palette-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-cue": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:phosphor-semantic_Record_regular:closed",
-        "expandedIcon": "matched-folder:phosphor-semantic_Record_regular:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#448aff", "dark": "#448aff" },
       "visualApproved": true,
-      "artwork": "folder-phosphor-record",
-      "expandedArtwork": "folder-phosphor-record-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-cursor": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:lucide_MousePointer2:closed",
-        "expandedIcon": "matched-folder:lucide_MousePointer2:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#8491A5", "dark": "#8491A5" },
       "visualApproved": true,
-      "artwork": "folder-lucide-mouse-pointer-2",
-      "expandedArtwork": "folder-lucide-mouse-pointer-2-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-custom": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:lucide_PencilLine:closed",
-        "expandedIcon": "matched-folder:lucide_PencilLine:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#ff7043", "dark": "#ff7043" },
       "visualApproved": true,
-      "artwork": "folder-lucide-pencil-line",
-      "expandedArtwork": "folder-lucide-pencil-line-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-cypress": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:lucide_TreePine:closed",
-        "expandedIcon": "matched-folder:lucide_TreePine:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#009688", "dark": "#009688" },
       "visualApproved": true,
-      "artwork": "folder-lucide-tree-pine",
-      "expandedArtwork": "folder-lucide-tree-pine-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-dal": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:lucide_DatabaseSearch:closed",
-        "expandedIcon": "matched-folder:lucide_DatabaseSearch:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#f44336", "dark": "#f44336" },
       "visualApproved": true,
-      "artwork": "folder-lucide-database-search",
-      "expandedArtwork": "folder-lucide-database-search-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-dart": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:huge_Target02Icon:closed",
-        "expandedIcon": "matched-folder:huge_Target02Icon:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#2196f3", "dark": "#2196f3" },
       "visualApproved": true,
-      "artwork": "folder-huge-target-02",
-      "expandedArtwork": "folder-huge-target-02-open",
-      "stroke": { "scope": "motif", "scale": 0.8333333333333334 }
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-database": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:lucide_Database:closed",
-        "expandedIcon": "matched-folder:lucide_Database:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#ffca28", "dark": "#ffca28" },
       "visualApproved": true,
-      "artwork": "folder-lucide-database",
-      "expandedArtwork": "folder-lucide-database-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-debug": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:lucide_Bug:closed",
-        "expandedIcon": "matched-folder:lucide_Bug:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#f9a825", "dark": "#f9a825" },
       "visualApproved": true,
-      "artwork": "folder-lucide-bug",
-      "expandedArtwork": "folder-lucide-bug-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-decorators": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:lucide_AtSign:closed",
-        "expandedIcon": "matched-folder:lucide_AtSign:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#ab47bc", "dark": "#ab47bc" },
       "visualApproved": true,
-      "artwork": "folder-lucide-at-sign",
-      "expandedArtwork": "folder-lucide-at-sign-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-delta": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:huge_TriangleIcon:closed",
-        "expandedIcon": "matched-folder:huge_TriangleIcon:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#ec407a", "dark": "#ec407a" },
       "visualApproved": true,
-      "artwork": "folder-huge-triangle",
-      "expandedArtwork": "folder-huge-triangle-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-deprecated": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:lucide_TriangleAlert:closed",
-        "expandedIcon": "matched-folder:lucide_TriangleAlert:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#616161", "dark": "#616161" },
       "visualApproved": true,
-      "artwork": "folder-lucide-triangle-alert",
-      "expandedArtwork": "folder-lucide-triangle-alert-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-desktop": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:phosphor-semantic_DesktopTower_regular:closed",
-        "expandedIcon": "matched-folder:phosphor-semantic_DesktopTower_regular:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#039be5", "dark": "#039be5" },
       "visualApproved": true,
-      "artwork": "folder-phosphor-desktop-tower",
-      "expandedArtwork": "folder-phosphor-desktop-tower-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-development": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:huge_LaptopProgrammingIcon:closed",
-        "expandedIcon": "matched-folder:huge_LaptopProgrammingIcon:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#0288D1", "dark": "#0288D1" },
       "visualApproved": true,
-      "artwork": "folder-huge-laptop-programming",
-      "expandedArtwork": "folder-huge-laptop-programming-open",
-      "stroke": { "scope": "motif", "scale": 0.8333333333333334 }
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-directive": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:solar_move:closed",
-        "expandedIcon": "matched-folder:solar_move:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#f44336", "dark": "#f44336" },
       "visualApproved": true,
-      "artwork": "folder-solar-move",
-      "expandedArtwork": "folder-solar-move-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-dist": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:huge_Briefcase01Icon:closed",
-        "expandedIcon": "matched-folder:huge_Briefcase01Icon:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#e57373", "dark": "#e57373" },
       "visualApproved": true,
-      "artwork": "folder-huge-briefcase-01",
-      "expandedArtwork": "folder-huge-briefcase-01-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-docker": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:lucide_Ship:closed",
-        "expandedIcon": "matched-folder:lucide_Ship:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#039be5", "dark": "#039be5" },
       "visualApproved": true,
-      "artwork": "folder-lucide-ship",
-      "expandedArtwork": "folder-lucide-ship-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-docs": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:huge_FileTextIcon:closed",
-        "expandedIcon": "matched-folder:huge_FileTextIcon:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#0277bd", "dark": "#0277bd" },
       "visualApproved": true,
-      "artwork": "folder-huge-file-text",
-      "expandedArtwork": "folder-huge-file-text-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-download": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:lucide_Download:closed",
-        "expandedIcon": "matched-folder:lucide_Download:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#4caf50", "dark": "#4caf50" },
       "visualApproved": true,
-      "artwork": "folder-lucide-download",
-      "expandedArtwork": "folder-lucide-download-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-drizzle": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:huge_CloudDrizzleIcon:closed",
-        "expandedIcon": "matched-folder:huge_CloudDrizzleIcon:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#4caf50", "dark": "#4caf50" },
       "visualApproved": true,
-      "artwork": "folder-huge-cloud-drizzle",
-      "expandedArtwork": "folder-huge-cloud-drizzle-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-dump": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:lucide_Save:closed",
-        "expandedIcon": "matched-folder:lucide_Save:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#757575", "dark": "#757575" },
       "visualApproved": true,
-      "artwork": "folder-lucide-save",
-      "expandedArtwork": "folder-lucide-save-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-eas": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:huge_ChevronUpIcon:closed",
-        "expandedIcon": "matched-folder:huge_ChevronUpIcon:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#424242", "dark": "#424242" },
       "visualApproved": true,
-      "artwork": "folder-huge-chevron-up",
-      "expandedArtwork": "folder-huge-chevron-up-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-element": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:solar_square-dashed:closed",
-        "expandedIcon": "matched-folder:solar_square-dashed:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#ab47bc", "dark": "#ab47bc" },
       "visualApproved": true,
-      "artwork": "folder-solar-square-dashed",
-      "expandedArtwork": "folder-solar-square-dashed-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-enum": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:solar_rows-2:closed",
-        "expandedIcon": "matched-folder:solar_rows-2:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#26a69a", "dark": "#26a69a" },
       "visualApproved": true,
-      "artwork": "folder-solar-rows-2",
-      "expandedArtwork": "folder-solar-rows-2-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-environment": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:huge_MountainIcon:closed",
-        "expandedIcon": "matched-folder:huge_MountainIcon:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#66bb6a", "dark": "#66bb6a" },
       "visualApproved": true,
-      "artwork": "folder-huge-mountain",
-      "expandedArtwork": "folder-huge-mountain-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-error": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:huge_CircleXIcon:closed",
-        "expandedIcon": "matched-folder:huge_CircleXIcon:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#ef5350", "dark": "#ef5350" },
       "visualApproved": true,
-      "artwork": "folder-huge-circle-x",
-      "expandedArtwork": "folder-huge-circle-x-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-eslint": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:lucide_Hexagon:closed",
-        "expandedIcon": "matched-folder:lucide_Hexagon:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#5c6bc0", "dark": "#5c6bc0" },
       "visualApproved": true,
-      "artwork": "folder-lucide-hexagon",
-      "expandedArtwork": "folder-lucide-hexagon-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-event": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:solar_calendar:closed",
-        "expandedIcon": "matched-folder:solar_calendar:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#fbc02d", "dark": "#fbc02d" },
       "visualApproved": true,
-      "artwork": "folder-solar-calendar",
-      "expandedArtwork": "folder-solar-calendar-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-examples": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:lucide_SwatchBook:closed",
-        "expandedIcon": "matched-folder:lucide_SwatchBook:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#009688", "dark": "#009688" },
       "visualApproved": true,
-      "artwork": "folder-lucide-swatch-book",
-      "expandedArtwork": "folder-lucide-swatch-book-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-expo": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:huge_ChevronUpIcon:closed",
-        "expandedIcon": "matched-folder:huge_ChevronUpIcon:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#1976d2", "dark": "#1976d2" },
       "visualApproved": true,
-      "artwork": "folder-huge-chevron-up",
-      "expandedArtwork": "folder-huge-chevron-up-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-export": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:phosphor-semantic_Export_regular:closed",
-        "expandedIcon": "matched-folder:phosphor-semantic_Export_regular:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#ff8a65", "dark": "#ff8a65" },
       "visualApproved": true,
-      "artwork": "folder-phosphor-export",
-      "expandedArtwork": "folder-phosphor-export-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-fastlane": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:lucide_Route:closed",
-        "expandedIcon": "matched-folder:lucide_Route:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#1e88e5", "dark": "#1e88e5" },
       "visualApproved": true,
-      "artwork": "folder-lucide-route",
-      "expandedArtwork": "folder-lucide-route-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-favicon": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:lucide_Star:closed",
-        "expandedIcon": "matched-folder:lucide_Star:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#fbc02d", "dark": "#fbc02d" },
       "visualApproved": true,
-      "artwork": "folder-lucide-star",
-      "expandedArtwork": "folder-lucide-star-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-features": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:lucide_Sparkles:closed",
-        "expandedIcon": "matched-folder:lucide_Sparkles:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#689f38", "dark": "#689f38" },
       "visualApproved": true,
-      "artwork": "folder-lucide-sparkles",
-      "expandedArtwork": "folder-lucide-sparkles-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-filter": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:huge_FunnelIcon:closed",
-        "expandedIcon": "matched-folder:huge_FunnelIcon:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#7e57c2", "dark": "#7e57c2" },
       "visualApproved": true,
-      "artwork": "folder-huge-funnel",
-      "expandedArtwork": "folder-huge-funnel-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-firebase": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:lucide_Flame:closed",
-        "expandedIcon": "matched-folder:lucide_Flame:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#ff9100", "dark": "#ff9100" },
       "visualApproved": true,
-      "artwork": "folder-lucide-flame",
-      "expandedArtwork": "folder-lucide-flame-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-firestore": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:huge_ChevronsUpIcon:closed",
-        "expandedIcon": "matched-folder:huge_ChevronsUpIcon:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#2196f3", "dark": "#2196f3" },
       "visualApproved": true,
-      "artwork": "folder-huge-chevrons-up",
-      "expandedArtwork": "folder-huge-chevrons-up-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-flow": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:lucide_ShieldCheck:closed",
-        "expandedIcon": "matched-folder:lucide_ShieldCheck:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#546e7a", "dark": "#546e7a" },
       "visualApproved": true,
-      "artwork": "folder-lucide-shield-check",
-      "expandedArtwork": "folder-lucide-shield-check-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-flutter": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:phosphor-semantic_Feather_regular:closed",
-        "expandedIcon": "matched-folder:phosphor-semantic_Feather_regular:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#03a9f4", "dark": "#03a9f4" },
       "visualApproved": true,
-      "artwork": "folder-phosphor-feather",
-      "expandedArtwork": "folder-phosphor-feather-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-font": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:huge_TextFontIcon:closed",
-        "expandedIcon": "matched-folder:huge_TextFontIcon:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#ff5252", "dark": "#ff5252" },
       "visualApproved": true,
-      "artwork": "folder-huge-text-font",
-      "expandedArtwork": "folder-huge-text-font-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-forgejo": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:lucide_Anvil:closed",
-        "expandedIcon": "matched-folder:lucide_Anvil:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#757575", "dark": "#757575" },
       "visualApproved": true,
-      "artwork": "folder-lucide-anvil",
-      "expandedArtwork": "folder-lucide-anvil-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-form": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:lucide_SquarePen:closed",
-        "expandedIcon": "matched-folder:lucide_SquarePen:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#9c27b0", "dark": "#9c27b0" },
       "visualApproved": true,
-      "artwork": "folder-lucide-square-pen",
-      "expandedArtwork": "folder-lucide-square-pen-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-functions": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:lucide_SquareFunction:closed",
-        "expandedIcon": "matched-folder:lucide_SquareFunction:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#0288d1", "dark": "#0288d1" },
       "visualApproved": true,
-      "artwork": "folder-lucide-square-function",
-      "expandedArtwork": "folder-lucide-square-function-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-gamemaker": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:lucide_Joystick:closed",
-        "expandedIcon": "matched-folder:lucide_Joystick:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#26a69a", "dark": "#26a69a" },
       "visualApproved": true,
-      "artwork": "folder-lucide-joystick",
-      "expandedArtwork": "folder-lucide-joystick-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-gemini-ai": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:lucide_Sparkle:closed",
-        "expandedIcon": "matched-folder:lucide_Sparkle:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#42a5f5", "dark": "#42a5f5" },
       "visualApproved": true,
-      "artwork": "folder-lucide-sparkle",
-      "expandedArtwork": "folder-lucide-sparkle-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-generator": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:lucide_RefreshCw:closed",
-        "expandedIcon": "matched-folder:lucide_RefreshCw:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#ef5350", "dark": "#ef5350" },
       "visualApproved": true,
-      "artwork": "folder-lucide-refresh-cw",
-      "expandedArtwork": "folder-lucide-refresh-cw-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-gh-workflows": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:lucide_Workflow:closed",
-        "expandedIcon": "matched-folder:lucide_Workflow:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#546e7a", "dark": "#546e7a" },
       "visualApproved": true,
-      "artwork": "folder-lucide-workflow",
-      "expandedArtwork": "folder-lucide-workflow-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-git": {
       "kind": "folder",
-      "selection": {
-        "icon": "owner-pending:git:folder:closed",
-        "expandedIcon": "owner-pending:git:folder:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#F03C2E", "dark": "#F03C2E" },
       "visualApproved": true,
-      "artwork": "folder-owner-git",
-      "expandedArtwork": "folder-owner-git-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-gitea": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:lucide_Coffee:closed",
-        "expandedIcon": "matched-folder:lucide_Coffee:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#689f38", "dark": "#689f38" },
       "visualApproved": true,
-      "artwork": "folder-lucide-coffee",
-      "expandedArtwork": "folder-lucide-coffee-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-gitea-workflows": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:lucide_Workflow:closed",
-        "expandedIcon": "matched-folder:lucide_Workflow:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#689F38", "dark": "#689F38" },
       "visualApproved": true,
-      "artwork": "folder-lucide-workflow",
-      "expandedArtwork": "folder-lucide-workflow-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-github": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:lucide_GitBranch:closed",
-        "expandedIcon": "matched-folder:lucide_GitBranch:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#546e7a", "dark": "#546e7a" },
       "visualApproved": true,
-      "artwork": "folder-lucide-git-branch",
-      "expandedArtwork": "folder-lucide-git-branch-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-gitlab": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:lucide_GitMerge:closed",
-        "expandedIcon": "matched-folder:lucide_GitMerge:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#757575", "dark": "#757575" },
       "visualApproved": true,
-      "artwork": "folder-lucide-git-merge",
-      "expandedArtwork": "folder-lucide-git-merge-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-global": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:lucide_Earth:closed",
-        "expandedIcon": "matched-folder:lucide_Earth:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#5c6bc0", "dark": "#5c6bc0" },
       "visualApproved": true,
-      "artwork": "folder-lucide-earth",
-      "expandedArtwork": "folder-lucide-earth-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-go": {
       "kind": "folder",
-      "selection": {
-        "icon": "owner-pending:go:folder:closed",
-        "expandedIcon": "owner-pending:go:folder:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#DCC8BB", "dark": "#DCC8BB" },
       "visualApproved": true,
-      "artwork": "folder-owner-go",
-      "expandedArtwork": "folder-owner-go-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-godot": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:lucide_Bot:closed",
-        "expandedIcon": "matched-folder:lucide_Bot:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#42a5f5", "dark": "#42a5f5" },
       "visualApproved": true,
-      "artwork": "folder-lucide-bot",
-      "expandedArtwork": "folder-lucide-bot-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-gradle": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:lucide_Hammer:closed",
-        "expandedIcon": "matched-folder:lucide_Hammer:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#0097a7", "dark": "#0097a7" },
       "visualApproved": true,
-      "artwork": "folder-lucide-hammer",
-      "expandedArtwork": "folder-lucide-hammer-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-graphql": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:phosphor-semantic_Graph_regular:closed",
-        "expandedIcon": "matched-folder:phosphor-semantic_Graph_regular:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#ec407a", "dark": "#ec407a" },
       "visualApproved": true,
-      "artwork": "folder-phosphor-graph",
-      "expandedArtwork": "folder-phosphor-graph-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-guard": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:lucide_ShieldMinus:closed",
-        "expandedIcon": "matched-folder:lucide_ShieldMinus:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#43a047", "dark": "#43a047" },
       "visualApproved": true,
-      "artwork": "folder-lucide-shield-minus",
-      "expandedArtwork": "folder-lucide-shield-minus-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-gulp": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:huge_CupSodaIcon:closed",
-        "expandedIcon": "matched-folder:huge_CupSodaIcon:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#ff5252", "dark": "#ff5252" },
       "visualApproved": true,
-      "artwork": "folder-huge-cup-soda",
-      "expandedArtwork": "folder-huge-cup-soda-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-helm": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:lucide_ShipWheel:closed",
-        "expandedIcon": "matched-folder:lucide_ShipWheel:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#00acc1", "dark": "#00acc1" },
       "visualApproved": true,
-      "artwork": "folder-lucide-ship-wheel",
-      "expandedArtwork": "folder-lucide-ship-wheel-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-helper": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:lucide_Highlighter:closed",
-        "expandedIcon": "matched-folder:lucide_Highlighter:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#afb42b", "dark": "#afb42b" },
       "visualApproved": true,
-      "artwork": "folder-lucide-highlighter",
-      "expandedArtwork": "folder-lucide-highlighter-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-home": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:solar_home:closed",
-        "expandedIcon": "matched-folder:solar_home:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#ff5252", "dark": "#ff5252" },
       "visualApproved": true,
-      "artwork": "folder-solar-home",
-      "expandedArtwork": "folder-solar-home-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-hook": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:lucide_FishingHook:closed",
-        "expandedIcon": "matched-folder:lucide_FishingHook:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#7e57c2", "dark": "#7e57c2" },
       "visualApproved": true,
-      "artwork": "folder-lucide-fishing-hook",
-      "expandedArtwork": "folder-lucide-fishing-hook-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-husky": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:lucide_PawPrint:closed",
-        "expandedIcon": "matched-folder:lucide_PawPrint:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#607d8b", "dark": "#607d8b" },
       "visualApproved": true,
-      "artwork": "folder-lucide-paw-print",
-      "expandedArtwork": "folder-lucide-paw-print-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-i18n": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:lucide_Languages:closed",
-        "expandedIcon": "matched-folder:lucide_Languages:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#5c6bc0", "dark": "#5c6bc0" },
       "visualApproved": true,
-      "artwork": "folder-lucide-languages",
-      "expandedArtwork": "folder-lucide-languages-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-images": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:huge_Image01Icon:closed",
-        "expandedIcon": "matched-folder:huge_Image01Icon:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#009688", "dark": "#009688" },
       "visualApproved": true,
-      "artwork": "folder-huge-image-01",
-      "expandedArtwork": "folder-huge-image-01-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-import": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:lucide_Import:closed",
-        "expandedIcon": "matched-folder:lucide_Import:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#afb42b", "dark": "#afb42b" },
       "visualApproved": true,
-      "artwork": "folder-lucide-import",
-      "expandedArtwork": "folder-lucide-import-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-include": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:huge_AddCircleIcon:closed",
-        "expandedIcon": "matched-folder:huge_AddCircleIcon:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#039be5", "dark": "#039be5" },
       "visualApproved": true,
-      "artwork": "folder-huge-add-circle",
-      "expandedArtwork": "folder-huge-add-circle-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-input": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:lucide_TextCursorInput:closed",
-        "expandedIcon": "matched-folder:lucide_TextCursorInput:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#00acc1", "dark": "#00acc1" },
       "visualApproved": true,
-      "artwork": "folder-lucide-text-cursor-input",
-      "expandedArtwork": "folder-lucide-text-cursor-input-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-instructions": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:lucide_ListOrdered:closed",
-        "expandedIcon": "matched-folder:lucide_ListOrdered:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#00B8D4", "dark": "#00B8D4" },
       "visualApproved": true,
-      "artwork": "folder-lucide-list-ordered",
-      "expandedArtwork": "folder-lucide-list-ordered-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-intellij": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:phosphor-semantic_Lightbulb_regular:closed",
-        "expandedIcon": "matched-folder:phosphor-semantic_Lightbulb_regular:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#546e7a", "dark": "#546e7a" },
       "visualApproved": true,
-      "artwork": "folder-phosphor-lightbulb",
-      "expandedArtwork": "folder-phosphor-lightbulb-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-interceptor": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:huge_FunnelIcon:closed",
-        "expandedIcon": "matched-folder:huge_FunnelIcon:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#ff9800", "dark": "#ff9800" },
       "visualApproved": true,
-      "artwork": "folder-huge-funnel",
-      "expandedArtwork": "folder-huge-funnel-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-interface": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:lucide_AppWindow:closed",
-        "expandedIcon": "matched-folder:lucide_AppWindow:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#1976d2", "dark": "#1976d2" },
       "visualApproved": true,
-      "artwork": "folder-lucide-app-window",
-      "expandedArtwork": "folder-lucide-app-window-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-ios": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:huge_SmartPhone01Icon:closed",
-        "expandedIcon": "matched-folder:huge_SmartPhone01Icon:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#78909c", "dark": "#78909c" },
       "visualApproved": true,
-      "artwork": "folder-huge-smart-phone-01",
-      "expandedArtwork": "folder-huge-smart-phone-01-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-java": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:lucide_Coffee:closed",
-        "expandedIcon": "matched-folder:lucide_Coffee:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#ef5350", "dark": "#ef5350" },
       "visualApproved": true,
-      "artwork": "folder-lucide-coffee",
-      "expandedArtwork": "folder-lucide-coffee-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-javascript": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:huge_JavaScriptIcon:closed",
-        "expandedIcon": "matched-folder:huge_JavaScriptIcon:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#ffca28", "dark": "#ffca28" },
       "visualApproved": true,
-      "artwork": "folder-huge-java-script",
-      "expandedArtwork": "folder-huge-java-script-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-jinja": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:huge_TorriGateIcon:closed",
-        "expandedIcon": "matched-folder:huge_TorriGateIcon:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#8491A5", "dark": "#8491A5" },
       "visualApproved": true,
-      "artwork": "folder-huge-torri-gate",
-      "expandedArtwork": "folder-huge-torri-gate-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-job": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:lucide_Briefcase:closed",
-        "expandedIcon": "matched-folder:lucide_Briefcase:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#ffa000", "dark": "#ffa000" },
       "visualApproved": true,
-      "artwork": "folder-lucide-briefcase",
-      "expandedArtwork": "folder-lucide-briefcase-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-json": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:lucide_Braces:closed",
-        "expandedIcon": "matched-folder:lucide_Braces:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#f9a825", "dark": "#f9a825" },
       "visualApproved": true,
-      "artwork": "folder-lucide-braces",
-      "expandedArtwork": "folder-lucide-braces-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-jupyter": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:lucide_Orbit:closed",
-        "expandedIcon": "matched-folder:lucide_Orbit:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#ff9800", "dark": "#ff9800" },
       "visualApproved": true,
-      "artwork": "folder-lucide-orbit",
-      "expandedArtwork": "folder-lucide-orbit-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-keys": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:lucide_KeyRound:closed",
-        "expandedIcon": "matched-folder:lucide_KeyRound:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#26a69a", "dark": "#26a69a" },
       "visualApproved": true,
-      "artwork": "folder-lucide-key-round",
-      "expandedArtwork": "folder-lucide-key-round-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-kotlin": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:lucide_TreePalm:closed",
-        "expandedIcon": "matched-folder:lucide_TreePalm:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#9c27b0", "dark": "#9c27b0" },
       "visualApproved": true,
-      "artwork": "folder-lucide-tree-palm",
-      "expandedArtwork": "folder-lucide-tree-palm-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-kubernetes": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:huge_ShipWheelIcon:closed",
-        "expandedIcon": "matched-folder:huge_ShipWheelIcon:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#448aff", "dark": "#448aff" },
       "visualApproved": true,
-      "artwork": "folder-huge-ship-wheel",
-      "expandedArtwork": "folder-huge-ship-wheel-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-kusto": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:lucide_DatabaseSearch:closed",
-        "expandedIcon": "matched-folder:lucide_DatabaseSearch:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#1e88e5", "dark": "#1e88e5" },
       "visualApproved": true,
-      "artwork": "folder-lucide-database-search",
-      "expandedArtwork": "folder-lucide-database-search-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-layout": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:lucide_LayoutTemplate:closed",
-        "expandedIcon": "matched-folder:lucide_LayoutTemplate:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#039be5", "dark": "#039be5" },
       "visualApproved": true,
-      "artwork": "folder-lucide-layout-template",
-      "expandedArtwork": "folder-lucide-layout-template-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-lefthook": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:lucide_FishingHook:closed",
-        "expandedIcon": "matched-folder:lucide_FishingHook:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#b71c1c", "dark": "#b71c1c" },
       "visualApproved": true,
-      "artwork": "folder-lucide-fishing-hook",
-      "expandedArtwork": "folder-lucide-fishing-hook-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-less": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:lucide_Palette:closed",
-        "expandedIcon": "matched-folder:lucide_Palette:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#0277bd", "dark": "#0277bd" },
       "visualApproved": true,
-      "artwork": "folder-lucide-palette",
-      "expandedArtwork": "folder-lucide-palette-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-lib": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:phosphor-semantic_Books_regular:closed",
-        "expandedIcon": "matched-folder:phosphor-semantic_Books_regular:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#c0ca33", "dark": "#c0ca33" },
       "visualApproved": true,
-      "artwork": "folder-phosphor-books",
-      "expandedArtwork": "folder-phosphor-books-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-license": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:lucide_Scale:closed",
-        "expandedIcon": "matched-folder:lucide_Scale:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#ff5722", "dark": "#ff5722" },
       "visualApproved": true,
-      "artwork": "folder-lucide-scale",
-      "expandedArtwork": "folder-lucide-scale-open",
-      "stroke": { "scope": "motif", "scale": 1 }
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-link": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:lucide_Link:closed",
-        "expandedIcon": "matched-folder:lucide_Link:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#7e57c2", "dark": "#7e57c2" },
       "visualApproved": true,
-      "artwork": "folder-lucide-link",
-      "expandedArtwork": "folder-lucide-link-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-linux": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:huge_CommandLineIcon:closed",
-        "expandedIcon": "matched-folder:huge_CommandLineIcon:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#f9a825", "dark": "#f9a825" },
       "visualApproved": true,
-      "artwork": "folder-huge-command-line",
-      "expandedArtwork": "folder-huge-command-line-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-liquibase": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:lucide_Database:closed",
-        "expandedIcon": "matched-folder:lucide_Database:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#f44336", "dark": "#f44336" },
       "visualApproved": true,
-      "artwork": "folder-lucide-database",
-      "expandedArtwork": "folder-lucide-database-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-log": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:lucide_ScrollText:closed",
-        "expandedIcon": "matched-folder:lucide_ScrollText:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#afb42b", "dark": "#afb42b" },
       "visualApproved": true,
-      "artwork": "folder-lucide-scroll-text",
-      "expandedArtwork": "folder-lucide-scroll-text-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-lottie": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:huge_SplineIcon:closed",
-        "expandedIcon": "matched-folder:huge_SplineIcon:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#00bfa5", "dark": "#00bfa5" },
       "visualApproved": true,
-      "artwork": "folder-huge-spline",
-      "expandedArtwork": "folder-huge-spline-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-lua": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:lucide_Gamepad2:closed",
-        "expandedIcon": "matched-folder:lucide_Gamepad2:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#42a5f5", "dark": "#42a5f5" },
       "visualApproved": true,
-      "artwork": "folder-lucide-gamepad-2",
-      "expandedArtwork": "folder-lucide-gamepad-2-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-luau": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:lucide_CodeXml:closed",
-        "expandedIcon": "matched-folder:lucide_CodeXml:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#42a5f5", "dark": "#42a5f5" },
       "visualApproved": true,
-      "artwork": "folder-lucide-code-xml",
-      "expandedArtwork": "folder-lucide-code-xml-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-macos": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:lucide_Command:closed",
-        "expandedIcon": "matched-folder:lucide_Command:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#546e7a", "dark": "#546e7a" },
       "visualApproved": true,
-      "artwork": "folder-lucide-command",
-      "expandedArtwork": "folder-lucide-command-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-mail": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:lucide_Mail:closed",
-        "expandedIcon": "matched-folder:lucide_Mail:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#ff5252", "dark": "#ff5252" },
       "visualApproved": true,
-      "artwork": "folder-lucide-mail",
-      "expandedArtwork": "folder-lucide-mail-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-mappings": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:lucide_TableProperties:closed",
-        "expandedIcon": "matched-folder:lucide_TableProperties:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#afb42b", "dark": "#afb42b" },
       "visualApproved": true,
-      "artwork": "folder-lucide-table-properties",
-      "expandedArtwork": "folder-lucide-table-properties-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-markdown": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:huge_FileTextIcon:closed",
-        "expandedIcon": "matched-folder:huge_FileTextIcon:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#0277bd", "dark": "#0277bd" },
       "visualApproved": true,
-      "artwork": "folder-huge-file-text",
-      "expandedArtwork": "folder-huge-file-text-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-mercurial": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:solar_planet:closed",
-        "expandedIcon": "matched-folder:solar_planet:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#78909c", "dark": "#78909c" },
       "visualApproved": true,
-      "artwork": "folder-solar-planet",
-      "expandedArtwork": "folder-solar-planet-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-messages": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:solar_chat-round-line:closed",
-        "expandedIcon": "matched-folder:solar_chat-round-line:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#ff9800", "dark": "#ff9800" },
       "visualApproved": true,
-      "artwork": "folder-solar-chat-round-line",
-      "expandedArtwork": "folder-solar-chat-round-line-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-meta": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:lucide_Tags:closed",
-        "expandedIcon": "matched-folder:lucide_Tags:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#7cb342", "dark": "#7cb342" },
       "visualApproved": true,
-      "artwork": "folder-lucide-tags",
-      "expandedArtwork": "folder-lucide-tags-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-metro": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:solar_tram:closed",
-        "expandedIcon": "matched-folder:solar_tram:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#ef5350", "dark": "#ef5350" },
       "visualApproved": true,
-      "artwork": "folder-solar-tram",
-      "expandedArtwork": "folder-solar-tram-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-middleware": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:lucide_Puzzle:closed",
-        "expandedIcon": "matched-folder:lucide_Puzzle:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#5c6bc0", "dark": "#5c6bc0" },
       "visualApproved": true,
-      "artwork": "folder-lucide-puzzle",
-      "expandedArtwork": "folder-lucide-puzzle-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-migrations": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:lucide_DatabaseArrowDown:closed",
-        "expandedIcon": "matched-folder:lucide_DatabaseArrowDown:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#ec407a", "dark": "#ec407a" },
       "visualApproved": true,
-      "artwork": "folder-lucide-database-arrow-down",
-      "expandedArtwork": "folder-lucide-database-arrow-down-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-mjml": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:lucide_LayoutTemplate:closed",
-        "expandedIcon": "matched-folder:lucide_LayoutTemplate:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#ff5722", "dark": "#ff5722" },
       "visualApproved": true,
-      "artwork": "folder-lucide-layout-template",
-      "expandedArtwork": "folder-lucide-layout-template-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-mobile": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:huge_SmartPhone01Icon:closed",
-        "expandedIcon": "matched-folder:huge_SmartPhone01Icon:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#ff5252", "dark": "#ff5252" },
       "visualApproved": true,
-      "artwork": "folder-huge-smart-phone-01",
-      "expandedArtwork": "folder-huge-smart-phone-01-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-mock": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:lucide_Drama:closed",
-        "expandedIcon": "matched-folder:lucide_Drama:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#8d6e63", "dark": "#8d6e63" },
       "visualApproved": true,
-      "artwork": "folder-lucide-drama",
-      "expandedArtwork": "folder-lucide-drama-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-mojo": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:solar_fire:closed",
-        "expandedIcon": "matched-folder:solar_fire:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#ff7043", "dark": "#ff7043" },
       "visualApproved": true,
-      "artwork": "folder-solar-fire",
-      "expandedArtwork": "folder-solar-fire-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-molecule": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:huge_MoleculesIcon:closed",
-        "expandedIcon": "matched-folder:huge_MoleculesIcon:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#ff9800", "dark": "#ff9800" },
       "visualApproved": true,
-      "artwork": "folder-huge-molecules",
-      "expandedArtwork": "folder-huge-molecules-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-moon": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:lucide_Moon:closed",
-        "expandedIcon": "matched-folder:lucide_Moon:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#7e57c2", "dark": "#7e57c2" },
       "visualApproved": true,
-      "artwork": "folder-lucide-moon",
-      "expandedArtwork": "folder-lucide-moon-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-netlify": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:lucide_Globe:closed",
-        "expandedIcon": "matched-folder:lucide_Globe:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#26a69a", "dark": "#26a69a" },
       "visualApproved": true,
-      "artwork": "folder-lucide-globe",
-      "expandedArtwork": "folder-lucide-globe-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-next": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:solar_route:closed",
-        "expandedIcon": "matched-folder:solar_route:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#546e7a", "dark": "#546e7a" },
       "visualApproved": true,
-      "artwork": "folder-solar-route",
-      "expandedArtwork": "folder-solar-route-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-nginx": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:lucide_Hexagon:closed",
-        "expandedIcon": "matched-folder:lucide_Hexagon:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#388e3c", "dark": "#388e3c" },
       "visualApproved": true,
-      "artwork": "folder-lucide-hexagon",
-      "expandedArtwork": "folder-lucide-hexagon-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-node": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:lucide_Hexagon:closed",
-        "expandedIcon": "matched-folder:lucide_Hexagon:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#8bc34a", "dark": "#8bc34a" },
       "visualApproved": true,
-      "artwork": "folder-lucide-hexagon",
-      "expandedArtwork": "folder-lucide-hexagon-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-nuxt": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:huge_MountainIcon:closed",
-        "expandedIcon": "matched-folder:huge_MountainIcon:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#00e676", "dark": "#00e676" },
       "visualApproved": true,
-      "artwork": "folder-huge-mountain",
-      "expandedArtwork": "folder-huge-mountain-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-obsidian": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:huge_GemIcon:closed",
-        "expandedIcon": "matched-folder:huge_GemIcon:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#673ab7", "dark": "#673ab7" },
       "visualApproved": true,
-      "artwork": "folder-huge-gem",
-      "expandedArtwork": "folder-huge-gem-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-opencode": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:lucide_Bot:closed",
-        "expandedIcon": "matched-folder:lucide_Bot:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#607d8b", "dark": "#607d8b" },
       "visualApproved": true,
-      "artwork": "folder-lucide-bot",
-      "expandedArtwork": "folder-lucide-bot-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-organism": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:huge_DnaIcon:closed",
-        "expandedIcon": "matched-folder:huge_DnaIcon:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#009688", "dark": "#009688" },
       "visualApproved": true,
-      "artwork": "folder-huge-dna",
-      "expandedArtwork": "folder-huge-dna-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-other": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:phosphor-semantic_DotsThreeCircle_regular:closed",
-        "expandedIcon": "matched-folder:phosphor-semantic_DotsThreeCircle_regular:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#ff7043", "dark": "#ff7043" },
       "visualApproved": true,
-      "artwork": "folder-phosphor-dots-three-circle",
-      "expandedArtwork": "folder-phosphor-dots-three-circle-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-packages": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:huge_PackageIcon:closed",
-        "expandedIcon": "matched-folder:huge_PackageIcon:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#1e88e5", "dark": "#1e88e5" },
       "visualApproved": true,
-      "artwork": "folder-huge-package",
-      "expandedArtwork": "folder-huge-package-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-pdf": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:huge_Pdf01Icon:closed",
-        "expandedIcon": "matched-folder:huge_Pdf01Icon:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#ef5350", "dark": "#ef5350" },
       "visualApproved": true,
-      "artwork": "folder-huge-pdf-01",
-      "expandedArtwork": "folder-huge-pdf-01-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-pdm": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:lucide_Hexagon:closed",
-        "expandedIcon": "matched-folder:lucide_Hexagon:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#9575cd", "dark": "#9575cd" },
       "visualApproved": true,
-      "artwork": "folder-lucide-hexagon",
-      "expandedArtwork": "folder-lucide-hexagon-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-php": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:lucide_CodeXml:closed",
-        "expandedIcon": "matched-folder:lucide_CodeXml:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#1e88e5", "dark": "#1e88e5" },
       "visualApproved": true,
-      "artwork": "folder-lucide-code-xml",
-      "expandedArtwork": "folder-lucide-code-xml-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-phpmailer": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:lucide_Mail:closed",
-        "expandedIcon": "matched-folder:lucide_Mail:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#616161", "dark": "#616161" },
       "visualApproved": true,
-      "artwork": "folder-lucide-mail",
-      "expandedArtwork": "folder-lucide-mail-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-pipe": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:phosphor-semantic_Pipe_regular:closed",
-        "expandedIcon": "matched-folder:phosphor-semantic_Pipe_regular:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#00897b", "dark": "#00897b" },
       "visualApproved": true,
-      "artwork": "folder-phosphor-pipe",
-      "expandedArtwork": "folder-phosphor-pipe-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-plastic": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:solar_bottle:closed",
-        "expandedIcon": "matched-folder:solar_bottle:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#ff9800", "dark": "#ff9800" },
       "visualApproved": true,
-      "artwork": "folder-solar-bottle",
-      "expandedArtwork": "folder-solar-bottle-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-plugin": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:lucide_Plug:closed",
-        "expandedIcon": "matched-folder:lucide_Plug:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#0288d1", "dark": "#0288d1" },
       "visualApproved": true,
-      "artwork": "folder-lucide-plug",
-      "expandedArtwork": "folder-lucide-plug-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-policy": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:huge_GavelIcon:closed",
-        "expandedIcon": "matched-folder:huge_GavelIcon:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#0288d1", "dark": "#0288d1" },
       "visualApproved": true,
-      "artwork": "folder-huge-gavel",
-      "expandedArtwork": "folder-huge-gavel-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-postman": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:lucide_Send:closed",
-        "expandedIcon": "matched-folder:lucide_Send:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#ff6e40", "dark": "#ff6e40" },
       "visualApproved": true,
-      "artwork": "folder-lucide-send",
-      "expandedArtwork": "folder-lucide-send-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-powershell": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:huge_CommandLineIcon:closed",
-        "expandedIcon": "matched-folder:huge_CommandLineIcon:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#03a9f4", "dark": "#03a9f4" },
       "visualApproved": true,
-      "artwork": "folder-huge-command-line",
-      "expandedArtwork": "folder-huge-command-line-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-prisma": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:huge_TriangleIcon:closed",
-        "expandedIcon": "matched-folder:huge_TriangleIcon:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#00bfa5", "dark": "#00bfa5" },
       "visualApproved": true,
-      "artwork": "folder-huge-triangle",
-      "expandedArtwork": "folder-huge-triangle-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-private": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:lucide_Lock:closed",
-        "expandedIcon": "matched-folder:lucide_Lock:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#ff5252", "dark": "#ff5252" },
       "visualApproved": true,
-      "artwork": "folder-lucide-lock",
-      "expandedArtwork": "folder-lucide-lock-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-project": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:huge_KanbanIcon:closed",
-        "expandedIcon": "matched-folder:huge_KanbanIcon:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#1e88e5", "dark": "#1e88e5" },
       "visualApproved": true,
-      "artwork": "folder-huge-kanban",
-      "expandedArtwork": "folder-huge-kanban-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-prompts": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:lucide_MessageSquareText:closed",
-        "expandedIcon": "matched-folder:lucide_MessageSquareText:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#5c6bc0", "dark": "#5c6bc0" },
       "visualApproved": true,
-      "artwork": "folder-lucide-message-square-text",
-      "expandedArtwork": "folder-lucide-message-square-text-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-proto": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:lucide_Binary:closed",
-        "expandedIcon": "matched-folder:lucide_Binary:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#ff7043", "dark": "#ff7043" },
       "visualApproved": true,
-      "artwork": "folder-lucide-binary",
-      "expandedArtwork": "folder-lucide-binary-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-public": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:lucide_Globe:closed",
-        "expandedIcon": "matched-folder:lucide_Globe:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#039be5", "dark": "#039be5" },
       "visualApproved": true,
-      "artwork": "folder-lucide-globe",
-      "expandedArtwork": "folder-lucide-globe-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-python": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:lucide_Worm:closed",
-        "expandedIcon": "matched-folder:lucide_Worm:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#42a5f5", "dark": "#42a5f5" },
       "visualApproved": true,
-      "artwork": "folder-lucide-worm",
-      "expandedArtwork": "folder-lucide-worm-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-pytorch": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:lucide_Flame:closed",
-        "expandedIcon": "matched-folder:lucide_Flame:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#f4511e", "dark": "#f4511e" },
       "visualApproved": true,
-      "artwork": "folder-lucide-flame",
-      "expandedArtwork": "folder-lucide-flame-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-quasar": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:lucide_Galaxy:closed",
-        "expandedIcon": "matched-folder:lucide_Galaxy:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#1976d2", "dark": "#1976d2" },
       "visualApproved": true,
-      "artwork": "folder-lucide-galaxy",
-      "expandedArtwork": "folder-lucide-galaxy-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-queue": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:lucide_ListOrdered:closed",
-        "expandedIcon": "matched-folder:lucide_ListOrdered:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#039be5", "dark": "#039be5" },
       "visualApproved": true,
-      "artwork": "folder-lucide-list-ordered",
-      "expandedArtwork": "folder-lucide-list-ordered-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-r": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:lucide_ChartScatter:closed",
-        "expandedIcon": "matched-folder:lucide_ChartScatter:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#1976d2", "dark": "#1976d2" },
       "visualApproved": true,
-      "artwork": "folder-lucide-chart-scatter",
-      "expandedArtwork": "folder-lucide-chart-scatter-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-redis": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:lucide_DatabaseZap:closed",
-        "expandedIcon": "matched-folder:lucide_DatabaseZap:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#EF5350", "dark": "#EF5350" },
       "visualApproved": true,
-      "artwork": "folder-lucide-database-zap",
-      "expandedArtwork": "folder-lucide-database-zap-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-repository": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:lucide_BookMarked:closed",
-        "expandedIcon": "matched-folder:lucide_BookMarked:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#43a047", "dark": "#43a047" },
       "visualApproved": true,
-      "artwork": "folder-lucide-book-marked",
-      "expandedArtwork": "folder-lucide-book-marked-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-resolver": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:huge_SearchCheckIcon:closed",
-        "expandedIcon": "matched-folder:huge_SearchCheckIcon:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#43a047", "dark": "#43a047" },
       "visualApproved": true,
-      "artwork": "folder-huge-search-check",
-      "expandedArtwork": "folder-huge-search-check-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-resource": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:huge_NewsIcon:closed",
-        "expandedIcon": "matched-folder:huge_NewsIcon:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#fbc02d", "dark": "#fbc02d" },
       "visualApproved": true,
-      "artwork": "folder-huge-news",
-      "expandedArtwork": "folder-huge-news-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-review": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:lucide_ScanSearch:closed",
-        "expandedIcon": "matched-folder:lucide_ScanSearch:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#2196f3", "dark": "#2196f3" },
       "visualApproved": true,
-      "artwork": "folder-lucide-scan-search",
-      "expandedArtwork": "folder-lucide-scan-search-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-robot": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:lucide_Bot:closed",
-        "expandedIcon": "matched-folder:lucide_Bot:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#ff5252", "dark": "#ff5252" },
       "visualApproved": true,
-      "artwork": "folder-lucide-bot",
-      "expandedArtwork": "folder-lucide-bot-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-root": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:solar_home-2:closed",
-        "expandedIcon": "matched-folder:solar_home-2:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#90a4ae", "dark": "#90a4ae" },
       "visualApproved": true,
-      "artwork": "folder-solar-home-2",
-      "expandedArtwork": "folder-solar-home-2-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-routes": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:huge_SplitIcon:closed",
-        "expandedIcon": "matched-folder:huge_SplitIcon:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#43a047", "dark": "#43a047" },
       "visualApproved": true,
-      "artwork": "folder-huge-split",
-      "expandedArtwork": "folder-huge-split-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-rules": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:lucide_Ruler:closed",
-        "expandedIcon": "matched-folder:lucide_Ruler:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#ef5350", "dark": "#ef5350" },
       "visualApproved": true,
-      "artwork": "folder-lucide-ruler",
-      "expandedArtwork": "folder-lucide-ruler-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-rust": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:lucide_Cog:closed",
-        "expandedIcon": "matched-folder:lucide_Cog:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#ff7043", "dark": "#ff7043" },
       "visualApproved": true,
-      "artwork": "folder-lucide-cog",
-      "expandedArtwork": "folder-lucide-cog-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-salt": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:lucide_ServerCog:closed",
-        "expandedIcon": "matched-folder:lucide_ServerCog:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#03a9f4", "dark": "#03a9f4" },
       "visualApproved": true,
-      "artwork": "folder-lucide-server-cog",
-      "expandedArtwork": "folder-lucide-server-cog-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-sandbox": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:lucide_Shapes:closed",
-        "expandedIcon": "matched-folder:lucide_Shapes:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#1e88e5", "dark": "#1e88e5" },
       "visualApproved": true,
-      "artwork": "folder-lucide-shapes",
-      "expandedArtwork": "folder-lucide-shapes-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-sass": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:lucide_Palette:closed",
-        "expandedIcon": "matched-folder:lucide_Palette:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#f06292", "dark": "#f06292" },
       "visualApproved": true,
-      "artwork": "folder-lucide-palette",
-      "expandedArtwork": "folder-lucide-palette-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-scala": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:huge_Stairs01Icon:closed",
-        "expandedIcon": "matched-folder:huge_Stairs01Icon:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#f44336", "dark": "#f44336" },
       "visualApproved": true,
-      "artwork": "folder-huge-stairs-01",
-      "expandedArtwork": "folder-huge-stairs-01-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-scons": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:lucide_Hammer:closed",
-        "expandedIcon": "matched-folder:lucide_Hammer:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#ef5350", "dark": "#ef5350" },
       "visualApproved": true,
-      "artwork": "folder-lucide-hammer",
-      "expandedArtwork": "folder-lucide-hammer-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-scrap": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:lucide_Trash2:closed",
-        "expandedIcon": "matched-folder:lucide_Trash2:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#616161", "dark": "#616161" },
       "visualApproved": true,
-      "artwork": "folder-lucide-trash-2",
-      "expandedArtwork": "folder-lucide-trash-2-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-scripts": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:lucide_ScrollText:closed",
-        "expandedIcon": "matched-folder:lucide_ScrollText:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#546e7a", "dark": "#546e7a" },
       "visualApproved": true,
-      "artwork": "folder-lucide-scroll-text",
-      "expandedArtwork": "folder-lucide-scroll-text-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-secure": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:lucide_ShieldCheck:closed",
-        "expandedIcon": "matched-folder:lucide_ShieldCheck:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#f9a825", "dark": "#f9a825" },
       "visualApproved": true,
-      "artwork": "folder-lucide-shield-check",
-      "expandedArtwork": "folder-lucide-shield-check-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-seeders": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:lucide_Sprout:closed",
-        "expandedIcon": "matched-folder:lucide_Sprout:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#43a047", "dark": "#43a047" },
       "visualApproved": true,
-      "artwork": "folder-lucide-sprout",
-      "expandedArtwork": "folder-lucide-sprout-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-server": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:lucide_Server:closed",
-        "expandedIcon": "matched-folder:lucide_Server:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#fbc02d", "dark": "#fbc02d" },
       "visualApproved": true,
-      "artwork": "folder-lucide-server",
-      "expandedArtwork": "folder-lucide-server-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-serverless": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:lucide_ServerOff:closed",
-        "expandedIcon": "matched-folder:lucide_ServerOff:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#ef5350", "dark": "#ef5350" },
       "visualApproved": true,
-      "artwork": "folder-lucide-server-off",
-      "expandedArtwork": "folder-lucide-server-off-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-shader": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:lucide_Blend:closed",
-        "expandedIcon": "matched-folder:lucide_Blend:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#ab47bc", "dark": "#ab47bc" },
       "visualApproved": true,
-      "artwork": "folder-lucide-blend",
-      "expandedArtwork": "folder-lucide-blend-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-shared": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:huge_CombineIcon:closed",
-        "expandedIcon": "matched-folder:huge_CombineIcon:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#ab47bc", "dark": "#ab47bc" },
       "visualApproved": true,
-      "artwork": "folder-huge-combine",
-      "expandedArtwork": "folder-huge-combine-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-simulations": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:phosphor-semantic_SlidersHorizontal_regular:closed",
-        "expandedIcon": "matched-folder:phosphor-semantic_SlidersHorizontal_regular:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#ab47bc", "dark": "#ab47bc" },
       "visualApproved": true,
-      "artwork": "folder-phosphor-sliders-horizontal",
-      "expandedArtwork": "folder-phosphor-sliders-horizontal-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-skills": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:lucide_ScrollText:closed",
-        "expandedIcon": "matched-folder:lucide_ScrollText:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#ff8f00", "dark": "#ff8f00" },
       "visualApproved": true,
-      "artwork": "folder-lucide-scroll-text",
-      "expandedArtwork": "folder-lucide-scroll-text-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-snapcraft": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:huge_PackageIcon:closed",
-        "expandedIcon": "matched-folder:huge_PackageIcon:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#66bb6a", "dark": "#66bb6a" },
       "visualApproved": true,
-      "artwork": "folder-huge-package",
-      "expandedArtwork": "folder-huge-package-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-snippet": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:lucide_Scissors:closed",
-        "expandedIcon": "matched-folder:lucide_Scissors:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#ff9800", "dark": "#ff9800" },
       "visualApproved": true,
-      "artwork": "folder-lucide-scissors",
-      "expandedArtwork": "folder-lucide-scissors-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-src": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:lucide_CodeXml:closed",
-        "expandedIcon": "matched-folder:lucide_CodeXml:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#4caf50", "dark": "#4caf50" },
       "visualApproved": true,
-      "artwork": "folder-lucide-code-xml",
-      "expandedArtwork": "folder-lucide-code-xml-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-src-tauri": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:huge_Settings02Icon:closed",
-        "expandedIcon": "matched-folder:huge_Settings02Icon:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#455a64", "dark": "#455a64" },
       "visualApproved": true,
-      "artwork": "folder-huge-settings-02",
-      "expandedArtwork": "folder-huge-settings-02-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-stack": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:huge_Layers01Icon:closed",
-        "expandedIcon": "matched-folder:huge_Layers01Icon:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#ffa726", "dark": "#ffa726" },
       "visualApproved": true,
-      "artwork": "folder-huge-layers-01",
-      "expandedArtwork": "folder-huge-layers-01-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-stencil": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:solar_widget:closed",
-        "expandedIcon": "matched-folder:solar_widget:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#448aff", "dark": "#448aff" },
       "visualApproved": true,
-      "artwork": "folder-solar-widget",
-      "expandedArtwork": "folder-solar-widget-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-store": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:lucide_Store:closed",
-        "expandedIcon": "matched-folder:lucide_Store:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#ff7043", "dark": "#ff7043" },
       "visualApproved": true,
-      "artwork": "folder-lucide-store",
-      "expandedArtwork": "folder-lucide-store-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-storybook": {
       "kind": "folder",
-      "selection": {
-        "icon": "owner-pending:storybook:folder:closed",
-        "expandedIcon": "owner-pending:storybook:folder:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#FF4785", "dark": "#FF4785" },
       "visualApproved": true,
-      "artwork": "folder-owner-storybook",
-      "expandedArtwork": "folder-owner-storybook-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-stylus": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:lucide_Pen:closed",
-        "expandedIcon": "matched-folder:lucide_Pen:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#c0ca33", "dark": "#c0ca33" },
       "visualApproved": true,
-      "artwork": "folder-lucide-pen",
-      "expandedArtwork": "folder-lucide-pen-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-sublime": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:huge_MountainIcon:closed",
-        "expandedIcon": "matched-folder:huge_MountainIcon:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#616161", "dark": "#616161" },
       "visualApproved": true,
-      "artwork": "folder-huge-mountain",
-      "expandedArtwork": "folder-huge-mountain-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-supabase": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:lucide_Zap:closed",
-        "expandedIcon": "matched-folder:lucide_Zap:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#66bb6a", "dark": "#66bb6a" },
       "visualApproved": true,
-      "artwork": "folder-lucide-zap",
-      "expandedArtwork": "folder-lucide-zap-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-svelte": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:phosphor-semantic_Feather_regular:closed",
-        "expandedIcon": "matched-folder:phosphor-semantic_Feather_regular:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#ff5722", "dark": "#ff5722" },
       "visualApproved": true,
-      "artwork": "folder-phosphor-feather",
-      "expandedArtwork": "folder-phosphor-feather-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-svg": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:lucide_Asterisk:closed",
-        "expandedIcon": "matched-folder:lucide_Asterisk:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#ffb300", "dark": "#ffb300" },
       "visualApproved": true,
-      "artwork": "folder-lucide-asterisk",
-      "expandedArtwork": "folder-lucide-asterisk-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-syntax": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:huge_SpellCheckIcon:closed",
-        "expandedIcon": "matched-folder:huge_SpellCheckIcon:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#ef5350", "dark": "#ef5350" },
       "visualApproved": true,
-      "artwork": "folder-huge-spell-check",
-      "expandedArtwork": "folder-huge-spell-check-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-target": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:lucide_Target:closed",
-        "expandedIcon": "matched-folder:lucide_Target:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#546e7a", "dark": "#546e7a" },
       "visualApproved": true,
-      "artwork": "folder-lucide-target",
-      "expandedArtwork": "folder-lucide-target-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-taskfile": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:phosphor-semantic_Cube_regular:closed",
-        "expandedIcon": "matched-folder:phosphor-semantic_Cube_regular:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#4db6ac", "dark": "#4db6ac" },
       "visualApproved": true,
-      "artwork": "folder-phosphor-cube",
-      "expandedArtwork": "folder-phosphor-cube-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-tasks": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:lucide_ListTodo:closed",
-        "expandedIcon": "matched-folder:lucide_ListTodo:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#5c6bc0", "dark": "#5c6bc0" },
       "visualApproved": true,
-      "artwork": "folder-lucide-list-todo",
-      "expandedArtwork": "folder-lucide-list-todo-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-television": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:solar_tv:closed",
-        "expandedIcon": "matched-folder:solar_tv:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#fbc02d", "dark": "#fbc02d" },
       "visualApproved": true,
-      "artwork": "folder-solar-tv",
-      "expandedArtwork": "folder-solar-tv-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-temp": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:solar_clock-circle:closed",
-        "expandedIcon": "matched-folder:solar_clock-circle:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#0097a7", "dark": "#0097a7" },
       "visualApproved": true,
-      "artwork": "folder-solar-clock-circle",
-      "expandedArtwork": "folder-solar-clock-circle-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-template": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:lucide_LayoutTemplate:closed",
-        "expandedIcon": "matched-folder:lucide_LayoutTemplate:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#8d6e63", "dark": "#8d6e63" },
       "visualApproved": true,
-      "artwork": "folder-lucide-layout-template",
-      "expandedArtwork": "folder-lucide-layout-template-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-terraform": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:lucide_Blocks:closed",
-        "expandedIcon": "matched-folder:lucide_Blocks:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#5c6bc0", "dark": "#5c6bc0" },
       "visualApproved": true,
-      "artwork": "folder-lucide-blocks",
-      "expandedArtwork": "folder-lucide-blocks-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-test": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:lucide_TestTube:closed",
-        "expandedIcon": "matched-folder:lucide_TestTube:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#00bfa5", "dark": "#00bfa5" },
       "visualApproved": true,
-      "artwork": "folder-lucide-test-tube",
-      "expandedArtwork": "folder-lucide-test-tube-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-theme": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:lucide_Palette:closed",
-        "expandedIcon": "matched-folder:lucide_Palette:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#1e88e5", "dark": "#1e88e5" },
       "visualApproved": true,
-      "artwork": "folder-lucide-palette",
-      "expandedArtwork": "folder-lucide-palette-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-toc": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:huge_TableOfContentsIcon:closed",
-        "expandedIcon": "matched-folder:huge_TableOfContentsIcon:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#2196f3", "dark": "#2196f3" },
       "visualApproved": true,
-      "artwork": "folder-huge-table-of-contents",
-      "expandedArtwork": "folder-huge-table-of-contents-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-tools": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:lucide_Wrench:closed",
-        "expandedIcon": "matched-folder:lucide_Wrench:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#1e88e5", "dark": "#1e88e5" },
       "visualApproved": true,
-      "artwork": "folder-lucide-wrench",
-      "expandedArtwork": "folder-lucide-wrench-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-trash": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:lucide_Trash2:closed",
-        "expandedIcon": "matched-folder:lucide_Trash2:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#f44336", "dark": "#f44336" },
       "visualApproved": true,
-      "artwork": "folder-lucide-trash-2",
-      "expandedArtwork": "folder-lucide-trash-2-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-trigger": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:lucide_Webhook:closed",
-        "expandedIcon": "matched-folder:lucide_Webhook:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#ffc107", "dark": "#ffc107" },
       "visualApproved": true,
-      "artwork": "folder-lucide-webhook",
-      "expandedArtwork": "folder-lucide-webhook-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-turborepo": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:huge_RadioButtonIcon:closed",
-        "expandedIcon": "matched-folder:huge_RadioButtonIcon:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#546e7a", "dark": "#546e7a" },
       "visualApproved": true,
-      "artwork": "folder-huge-radio-button",
-      "expandedArtwork": "folder-huge-radio-button-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-typescript": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:huge_Typescript02Icon:closed",
-        "expandedIcon": "matched-folder:huge_Typescript02Icon:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#0288d1", "dark": "#0288d1" },
       "visualApproved": true,
-      "artwork": "folder-huge-typescript-02",
-      "expandedArtwork": "folder-huge-typescript-02-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-ui": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:lucide_LayoutDashboard:closed",
-        "expandedIcon": "matched-folder:lucide_LayoutDashboard:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#ab47bc", "dark": "#ab47bc" },
       "visualApproved": true,
-      "artwork": "folder-lucide-layout-dashboard",
-      "expandedArtwork": "folder-lucide-layout-dashboard-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-unity": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:lucide_Gamepad2:closed",
-        "expandedIcon": "matched-folder:lucide_Gamepad2:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#2196f3", "dark": "#2196f3" },
       "visualApproved": true,
-      "artwork": "folder-lucide-gamepad-2",
-      "expandedArtwork": "folder-lucide-gamepad-2-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-update": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:lucide_CircleArrowUp:closed",
-        "expandedIcon": "matched-folder:lucide_CircleArrowUp:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#43a047", "dark": "#43a047" },
       "visualApproved": true,
-      "artwork": "folder-lucide-circle-arrow-up",
-      "expandedArtwork": "folder-lucide-circle-arrow-up-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-upload": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:lucide_Upload:closed",
-        "expandedIcon": "matched-folder:lucide_Upload:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#ff7043", "dark": "#ff7043" },
       "visualApproved": true,
-      "artwork": "folder-lucide-upload",
-      "expandedArtwork": "folder-lucide-upload-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-utils": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:solar_add-square:closed",
-        "expandedIcon": "matched-folder:solar_add-square:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#7cb342", "dark": "#7cb342" },
       "visualApproved": true,
-      "artwork": "folder-solar-add-square",
-      "expandedArtwork": "folder-solar-add-square-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-vercel": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:huge_TriangleIcon:closed",
-        "expandedIcon": "matched-folder:huge_TriangleIcon:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#546e7a", "dark": "#546e7a" },
       "visualApproved": true,
-      "artwork": "folder-huge-triangle",
-      "expandedArtwork": "folder-huge-triangle-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-verdaccio": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:phosphor-semantic_Package_regular:closed",
-        "expandedIcon": "matched-folder:phosphor-semantic_Package_regular:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#00897b", "dark": "#00897b" },
       "visualApproved": true,
-      "artwork": "folder-phosphor-package",
-      "expandedArtwork": "folder-phosphor-package-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-video": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:phosphor-semantic_Video_regular:closed",
-        "expandedIcon": "matched-folder:phosphor-semantic_Video_regular:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#ff9800", "dark": "#ff9800" },
       "visualApproved": true,
-      "artwork": "folder-phosphor-video",
-      "expandedArtwork": "folder-phosphor-video-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-views": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:lucide_FileCode:closed",
-        "expandedIcon": "matched-folder:lucide_FileCode:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#ff7043", "dark": "#ff7043" },
       "visualApproved": true,
-      "artwork": "folder-lucide-file-code",
-      "expandedArtwork": "folder-lucide-file-code-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-vm": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:huge_ComputerCloudIcon:closed",
-        "expandedIcon": "matched-folder:huge_ComputerCloudIcon:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#039be5", "dark": "#039be5" },
       "visualApproved": true,
-      "artwork": "folder-huge-computer-cloud",
-      "expandedArtwork": "folder-huge-computer-cloud-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-vscode": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:lucide_CodeXml:closed",
-        "expandedIcon": "matched-folder:lucide_CodeXml:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#42a5f5", "dark": "#42a5f5" },
       "visualApproved": true,
-      "artwork": "folder-lucide-code-xml",
-      "expandedArtwork": "folder-lucide-code-xml-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-vue": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:lucide_CodeXml:closed",
-        "expandedIcon": "matched-folder:lucide_CodeXml:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#009688", "dark": "#009688" },
       "visualApproved": true,
-      "artwork": "folder-lucide-code-xml",
-      "expandedArtwork": "folder-lucide-code-xml-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-vuepress": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:lucide_FileText:closed",
-        "expandedIcon": "matched-folder:lucide_FileText:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#41b883", "dark": "#41b883" },
       "visualApproved": true,
-      "artwork": "folder-lucide-file-text",
-      "expandedArtwork": "folder-lucide-file-text-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-wakatime": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:lucide_Timer:closed",
-        "expandedIcon": "matched-folder:lucide_Timer:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#455a64", "dark": "#455a64" },
       "visualApproved": true,
-      "artwork": "folder-lucide-timer",
-      "expandedArtwork": "folder-lucide-timer-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-webpack": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:lucide_Hexagon:closed",
-        "expandedIcon": "matched-folder:lucide_Hexagon:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#03a9f4", "dark": "#03a9f4" },
       "visualApproved": true,
-      "artwork": "folder-lucide-hexagon",
-      "expandedArtwork": "folder-lucide-hexagon-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-windows": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:lucide_LayoutGrid:closed",
-        "expandedIcon": "matched-folder:lucide_LayoutGrid:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#2196f3", "dark": "#2196f3" },
       "visualApproved": true,
-      "artwork": "folder-lucide-layout-grid",
-      "expandedArtwork": "folder-lucide-layout-grid-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-wordpress": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:lucide_Newspaper:closed",
-        "expandedIcon": "matched-folder:lucide_Newspaper:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#0277bd", "dark": "#0277bd" },
       "visualApproved": true,
-      "artwork": "folder-lucide-newspaper",
-      "expandedArtwork": "folder-lucide-newspaper-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-yarn": {
       "kind": "folder",
-      "selection": {
-        "icon": "owner-pending:yarn:folder:closed",
-        "expandedIcon": "owner-pending:yarn:folder:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#2C8EBB", "dark": "#2C8EBB" },
       "visualApproved": true,
-      "artwork": "folder-owner-yarn",
-      "expandedArtwork": "folder-owner-yarn-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-zeabur": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:huge_CloudUploadIcon:closed",
-        "expandedIcon": "matched-folder:huge_CloudUploadIcon:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#7e57c2", "dark": "#7e57c2" },
       "visualApproved": true,
-      "artwork": "folder-huge-cloud-upload",
-      "expandedArtwork": "folder-huge-cloud-upload-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     },
     "folder:folder-zed": {
       "kind": "folder",
-      "selection": {
-        "icon": "matched-folder:phosphor-semantic_CursorText_regular:closed",
-        "expandedIcon": "matched-folder:phosphor-semantic_CursorText_regular:open"
-      },
+      "selection": { "icon": "icon:folder-soft", "expandedIcon": "icon:folder-soft-open" },
       "color": { "light": "#536dfe", "dark": "#536dfe" },
       "visualApproved": true,
-      "artwork": "folder-phosphor-cursor-text",
-      "expandedArtwork": "folder-phosphor-cursor-text-open"
+      "artwork": "folder-soft",
+      "expandedArtwork": "folder-soft-open"
     }
   }
 }

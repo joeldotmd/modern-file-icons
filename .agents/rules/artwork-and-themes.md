@@ -6,7 +6,7 @@ The SVGs and their sibling JSON files in `icons/` are the source of truth for ar
 
 Themes decide which artwork to use and how to display it. The Modern File Icons theme's choices live in `themes/modern-file-icons/selections.json`, with positioning in `folder-calibration.json` and rights decisions in `rights.json`. Each future theme can have its own choices without changing shared SVGs.
 
-`schemas/` defines metadata contracts. `tools/icons.ts` generates `icons.json`; `tools/schema.ts` generates TypeScript declarations. The theme's `theme.json` and `associations.json` are generated files. Change authoritative artwork or theme data, then regenerate outputs rather than editing generated files directly.
+`schemas/` defines metadata contracts. `tools/icons.ts` generates `icons.json`; `tools/schema.ts` generates TypeScript declarations. The theme's `theme.json` and `associations.json` are generated files. Run `bun run folders:generate` after changing the plain folder outlines or folder colors in `selections.json`. The script updates both folder SVGs and the folder entries in `theme.json`. Change authoritative artwork or theme data, then regenerate outputs rather than editing generated files directly.
 
 ## Visual changes
 

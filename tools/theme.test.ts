@@ -65,6 +65,8 @@ test("release builds contain only eligible artwork and previews keep every repro
       if (artwork) expect(loaded.icons.get(artwork)?.release?.status).toBe("eligible");
     }
   }
+  // Check that the current theme still uses the one-third bleed per side documented for hosts.
+  expect(preview.bleed).toBeCloseTo(1 / 3, 12);
   for (const size of [18, 24]) {
     const box = bleedBox(size, preview.bleed);
     expect(Number.isInteger(box.image) && Number.isInteger(box.offset)).toBe(true);
